@@ -1,0 +1,7 @@
+
+
+/uploads/*
+!/uploads/.htaccess
+.env
+.DS_Store
+Thumbs.db
